@@ -2,6 +2,12 @@
 
 ID Scan recognizes identity documents from the camera or photo library and shows the document and extracted fields. The bundle ID is `tech.truverion.id.rec.ios`.
 
+[⬇️ Download Truverion ID Scan SDK for iOS](https://drive.google.com/file/d/1z9diLKEaLR6q8upcNF0goNrf3GOZl3AF/view?usp=sharing) · [📚 Developer documentation](https://docs.truverion.tech)
+
+## Demo walkthrough
+
+![Truverion ID Scan for iOS showing the home screen, camera scan, scan result, and extracted fields](assets/Truverion-id-scan-ios-sample-walkthrough.webp)
+
 ## Run on an iPhone
 
 1. Copy your iOS `idsdk.framework` and `TTVOCRCore.framework` beside `TruverionIDScan.xcodeproj`. The project already links and embeds both frameworks.
