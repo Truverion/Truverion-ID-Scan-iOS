@@ -4,6 +4,10 @@ ID Scan recognizes identity documents from the camera or photo library and shows
 
 [Download the Truverion ID Scan iOS SDK](https://drive.google.com/file/d/1dR_9QuA1E8-aUft6_o-AmQ70rBzBMFx_/view?usp=sharing)
 
+## Sample application walkthrough
+
+![Four iPhone screens showing the home screen, passport card capture, driver license capture, and scan results.](docs/Truverion-ID-Scan-iOS-Branded-Walkthrough.webp)
+
 ## Run on an iPhone
 
 1. Copy your iOS `idsdk.framework` and `TTVOCRCore.framework` beside `TruverionIDScan.xcodeproj`. The project already links and embeds both frameworks.
