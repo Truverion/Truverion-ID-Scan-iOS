@@ -2,7 +2,7 @@
 
 Scan a supported identity document with the camera or photo library. Review the document image, portrait, and extracted fields on the results screen.
 
-[Download the Truverion ID Scan iOS SDK](https://drive.google.com/file/d/1dR_9QuA1E8-aUft6_o-AmQ70rBzBMFx_/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech)
+[Download the Truverion ID Scan iOS SDK](https://drive.google.com/file/d/1dR_9QuA1E8-aUft6_o-AmQ70rBzBMFx_/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech) · [Contact & Support](#contact--support)
 
 ## Requirements
 
@@ -34,3 +34,22 @@ Scan a supported identity document with the camera or photo library. Review the 
 | Xcode cannot find an SDK framework | Verify the framework names and location beside `TruverionIDScan.xcodeproj`. |
 | Xcode cannot sign or install the app | Check the selected development team, device connection, and Developer Mode. |
 | SDK activation fails | Check the license file location and confirm the license was issued for `tech.truverion.id.rec.ios`. |
+
+## Contact & Support
+
+Contact Truverion for SDK integration, demo access, licensing, or technical support. See the [GitBook support guide](https://docs.truverion.tech/resources-and-support/contact-and-support) for what to include in your request.
+
+| Channel | Contact |
+| --- | --- |
+| ✉️ Email | [contact@truverion.tech](mailto:contact@truverion.tech) |
+| ✈️ Telegram | [@truverion](https://t.me/truverion) |
+| 💬 WhatsApp | [+1 (706) 254-1372](https://wa.me/17062541372) |
+
+### Website & social links
+
+| Channel | Link |
+| --- | --- |
+| 🌐 Website | [truverion.tech](https://truverion.tech) |
+| 💼 LinkedIn | [Truverion](https://www.linkedin.com/company/truverion) |
+| ⓕ Facebook | [Truverion](https://www.facebook.com/share/1FbpXN8z6x/) |
+| 𝕏 X | [@Truverion](https://x.com/Truverion) |
