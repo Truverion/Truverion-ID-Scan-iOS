@@ -7,13 +7,13 @@
 
 Use ID Scan to read a supported identity document with the iPhone camera or photo library. Review the document image, portrait, and extracted fields after capture.
 
-[GitBook sample guide](https://docs.truverion.tech/id-documents/id-document-recognition-sdk/mobile/ios/sample-application)
-
-[Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
-
 ## Download the demo
 
-[Truverion-ID-Scan-iOS.zip](https://drive.google.com/file/d/1lMDivrVBnEToDvUe79f5wbYC_ob0KApq/view?usp=sharing)
+**[Truverion-ID-Scan-iOS.zip](https://drive.google.com/file/d/1lMDivrVBnEToDvUe79f5wbYC_ob0KApq/view?usp=sharing)**
+
+Extract the ZIP and follow the setup steps below for iOS.
+
+[Platform guide](https://docs.truverion.tech/id-documents/id-document-recognition-sdk/mobile/ios/sample-application) · [Requirements](#requirements) · [Setup](#setup) · [Walkthrough](#walkthrough) · [Support](#contact--support)
 
 ## Features
 
@@ -32,12 +32,9 @@ Use ID Scan to read a supported identity document with the iPhone camera or phot
 
 ## Setup
 
-### Get the source
+### Open the project
 
-```bash
-git clone https://github.com/Truverion/Truverion-ID-Scan-iOS.git
-cd Truverion-ID-Scan-iOS
-```
+Use the extracted demo folder for the setup steps below.
 
 ### Install the SDK and run in Xcode
 
