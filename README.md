@@ -11,6 +11,10 @@ Use ID Scan to read a supported identity document with the iPhone camera or phot
 
 [Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
 
+## Download the demo
+
+[Truverion-ID-Scan-iOS.zip](https://drive.google.com/file/d/1lMDivrVBnEToDvUe79f5wbYC_ob0KApq/view?usp=sharing)
+
 ## Features
 
 - Scan identity documents with the camera or photo library.
