@@ -3,9 +3,13 @@
   <img src="assets/truverion-logo.svg" alt="Truverion" width="240">
 </picture>
 
-# ID Document Recognition for iOS
+# ID Document Recognition SDK for iOS
 
-Use ID Scan to read a supported identity document with the iPhone camera or photo library. Review the document image, portrait, and extracted fields after capture.
+Truverion ID Document Recognition SDK for iOS provides on-device identity document scanning, ID card OCR and automated data extraction for mobile identity verification and eKYC applications.
+
+Capture supported identity documents using the iPhone camera or select an existing image from the photo library. Extract identity information and review document and portrait previews with offline processing.
+
+[ID Document Recognition SDK](https://truverion.tech/id-document-recognition-sdk/) · [Online Demo](https://truverion.tech/id-document-verification-lab/) · [Developer Documentation](https://docs.truverion.tech/id-documents/id-document-recognition-sdk)
 
 ## Download the demo
 
@@ -18,9 +22,17 @@ Demo downloads are available by request.
 
 ## Features
 
-- Scan identity documents with the camera or photo library.
-- Review the document and portrait.
-- Inspect extracted fields.
+- On-device ID document recognition for iOS
+- ID card scanning and OCR
+- Supported passport card and driver's license recognition
+- Camera-based document capture
+- Document scanning from the photo library
+- Real-time document framing guidance
+- Structured identity data extraction
+- Document and portrait previews
+- Offline document processing
+- Swift and Xcode integration
+- Bundle ID-based license activation
 
 ## Requirements
 
@@ -71,6 +83,18 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 - [Read the GitBook sample guide](https://docs.truverion.tech/id-documents/id-document-recognition-sdk/mobile/ios/sample-application) for the platform walkthrough.
 - [Check platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) before integrating the SDK.
 - Explore the companion demo in [ID Recognition for Android](https://github.com/Truverion/Truverion-ID-Recognition-Android).
+
+## Licensing and Evaluation
+
+The Truverion ID Document Recognition SDK for iOS is available for evaluation and commercial deployment.
+
+- Perpetual commercial licensing
+- One-time payment
+- Unlimited document recognition within licensed deployments
+- No per-document processing fees
+- Bundle ID-based licensing
+
+[View Pricing and Licensing](https://truverion.tech/pricing/) · [Request SDK Access](https://truverion.tech/contact-us/)
 
 ## Contact & Support
 
