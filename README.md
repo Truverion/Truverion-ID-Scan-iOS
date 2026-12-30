@@ -83,6 +83,8 @@ Launch the app and wait for **SDK ready** before starting the workflow.
 - [Read the GitBook sample guide](https://docs.truverion.tech/id-documents/id-document-recognition-sdk/mobile/ios/sample-application) for the platform walkthrough.
 - [Check platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) before integrating the SDK.
 - Explore the companion demo in [ID Recognition for Android](https://github.com/Truverion/Truverion-ID-Recognition-Android).
+- Compare OCR output with the [Linux ID Document Recognition demo](https://github.com/Truverion/Truverion-ID-Document-Recognition-Demo).
+- For a separate check on how an ID was presented, see [ID Document Liveness Detection for Linux](https://github.com/Truverion/Truverion-ID-Document-Liveness-Detection-Demo).
 
 ## Licensing and Evaluation
 
