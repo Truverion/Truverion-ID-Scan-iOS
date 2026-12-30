@@ -3,13 +3,13 @@
   <img src="assets/truverion-logo.svg" alt="Truverion" width="240">
 </picture>
 
-# ID Document Recognition SDK for iOS
+# ID Document Recognition SDK for iOS with On-Device OCR
 
-Truverion ID Document Recognition SDK for iOS provides on-device identity document scanning, ID card OCR and automated data extraction for mobile identity verification and eKYC applications.
+Scan supported ID documents on an iPhone with Truverion’s Swift sample. Capture a passport card or driver’s license with the camera, or select a photo from the library for offline optical character recognition (OCR).
 
-Capture supported identity documents using the iPhone camera or select an existing image from the photo library. Extract identity information and review document and portrait previews with offline processing.
+Open **Scan Result** to review the extracted fields and compare them with the document image and portrait when available.
 
-[ID Document Recognition SDK](https://truverion.tech/id-document-recognition-sdk/) · [Online Demo](https://truverion.tech/id-document-verification-lab/) · [Developer Documentation](https://docs.truverion.tech/id-documents/id-document-recognition-sdk)
+[ID Document Recognition SDK](https://truverion.tech/id-document-recognition-sdk/) · [Try Document OCR](https://truverion.tech/id-document-verification-lab/) · [iOS OCR API](https://docs.truverion.tech/id-documents/id-document-recognition-sdk/mobile/ios/api-reference)
 
 ## Download the demo
 
